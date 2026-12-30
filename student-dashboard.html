@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - DevTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="DevTech logo">
+            <span>DevTech IT Solution</span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon" aria-label="Open menu">&#9776;</label>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="internships.html">Internships</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="student-dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+
+        <h1>Student Dashboard</h1>
+        <p>Manage Your Internship Activities</p>
+        </section>
+
+
+        <section class="section">
+
+            <h2>Student Information</h2>
+
+            <p><strong>Student Name:</strong> Rahul Sharma</p>
+            <p><strong>Student ID:</strong> <data value="STU101">STU101</data></p>
+            <p><strong>Email:</strong> rahul@example.com</p>
+            <p><strong>College:</strong> ABC Engineering College</p>
+            <p><strong>Course:</strong> B.E. Computer Engineering</p>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Internship Details</h2>
+
+            <p><strong>Domain:</strong> Java Full Stack Development</p>
+
+            <p>
+                <strong>Start Date:</strong>
+                <time datetime="2026-12-01">1 December 2026</time>
+            </p>
+
+            <p><strong>Duration:</strong> 2 Months</p>
+
+            <p><strong>Trainer:</strong> Amit Patil</p>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Assigned Tasks</h2>
+
+            <div class="table-wrap">
+            <table class="table">
+
+                <caption>Internship Task Details</caption>
+
+                <colgroup>
+                    <col>
+                    <col>
+                    <col>
+                    <col>
+                </colgroup>
+
+                <thead>
+                    <tr>
+                        <th>Task ID</th>
+                        <th>Task Name</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>T101</td>
+                        <td>HTML Basics</td>
+                        <td>25 December 2026</td>
+                        <td><strong>Completed</strong></td>
+                    </tr>
+
+                    <tr>
+                        <td>T102</td>
+                        <td>HTML Forms</td>
+                        <td>28 December 2026</td>
+                        <td>In Progress</td>
+                    </tr>
+
+                    <tr>
+                        <td>T103</td>
+                        <td>HTML Tables</td>
+                        <td>30 December 2026</td>
+                        <td>Pending</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Total Tasks</td>
+                        <td>3</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Internship Progress</h2>
+
+            <p>Overall Completion:</p>
+
+            <progress value="60" max="100">60%</progress>
+
+            <p>60% of the internship work has been completed.</p>
+
+            <p>
+                Attendance Performance:
+                <meter value="85" min="0" max="100">85%</meter>
+            </p>
+
+            <p>
+                Completed Tasks:
+                <output name="completed_tasks">1</output> out of 3
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Submission Status</h2>
+
+            <ul>
+                <li>HTML Basics - <ins>Submitted</ins></li>
+                <li>HTML Forms - In Progress</li>
+                <li>HTML Tables - Pending</li>
+            </ul>
+
+            <p>
+                <del>Old deadline: 20 December 2026</del>
+            </p>
+
+            <p>
+                <strong>Updated deadline:</strong> 28 December 2026
+            </p>
+
+            <p>
+                <s>Certificate Issued</s>
+                - Certificate is not yet issued.
+            </p>
+
+        </section>
+
+        <aside class="section light">
+
+            <h3>Reminder</h3>
+
+            <p>
+                Complete all assigned tasks before their deadlines
+                and maintain regular attendance.
+            </p>
+
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-box">
+            <h3>DevTech IT Solution</h3>
+            <p>Your Vision, Our Tech.</p>
+        </div>
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="services.html">Services</a>
+            <a href="internships.html">Internships</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h3>Reach Us</h3>
+            <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a>
+            <a href="https://www.devtechitsolution.in" target="_blank" rel="noopener">www.devtechitsolution.in</a>
+        </div>
+        <p class="copy">&copy; 2026 DevTech IT Solution.</p>
+    </footer>
+
+</body>
+</html>

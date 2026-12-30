@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Gallery - DevTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="DevTech logo">
+            <span>DevTech IT Solution</span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon" aria-label="Open menu">&#9776;</label>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="internships.html">Internships</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="student-dashboard.html">Dashboard</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+
+        <h1>DevTech Internship Gallery</h1>
+        <p>Memories and Activities of Our Interns</p>
+        </section>
+
+
+        <section class="section">
+
+            <h2>Internship Activity Images</h2>
+
+            <figure>
+                <img src="images/training.jpg"
+                     alt="Students attending internship training"
+                     width="300"
+                     height="200">
+
+                <figcaption>
+                    Students attending technical training.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <picture>
+                    <source srcset="images/workshop.webp"
+                            type="image/webp">
+
+                    <img src="images/workshop.jpg"
+                         alt="Students participating in a workshop"
+                         width="300"
+                         height="200">
+                </picture>
+
+                <figcaption>
+                    Students participating in a workshop.
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Internship Audio</h2>
+
+            <p>Listen to the internship introduction.</p>
+
+            <audio controls>
+                <source src="media/introduction.mp3"
+                        type="audio/mpeg">
+
+                Your browser does not support audio.
+            </audio>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Internship Training Video</h2>
+
+            <video width="400" height="250" controls>
+
+                <source src="media/training.mp4"
+                        type="video/mp4">
+
+                <track src="media/subtitles.vtt"
+                       kind="subtitles"
+                       srclang="en"
+                       label="English">
+
+                Your browser does not support video.
+
+            </video>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Useful Learning Website</h2>
+
+            <iframe
+                src="https://www.example.com"
+                width="500"
+                height="300"
+                title="Example learning website">
+            </iframe>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Embedded PDF Document</h2>
+
+            <embed
+                src="documents/internship-guide.pdf"
+                type="application/pdf"
+                width="500"
+                height="300">
+
+        </section>
+
+        <section class="section">
+
+            <h2>Internship Information Document</h2>
+
+            <object
+                data="documents/internship-guide.pdf"
+                type="application/pdf"
+                width="500"
+                height="300">
+
+                <p>
+                    PDF cannot be displayed.
+                    <a href="documents/internship-guide.pdf">
+                        Open the document
+                    </a>
+                </p>
+
+            </object>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Explore Our Internship Domains</h2>
+
+            <p>Click the image to explore the internship domains.</p>
+
+            <img
+                src="images/domains.jpg"
+                alt="Internship domain map"
+                usemap="#domainmap"
+                width="400"
+                height="250">
+
+            <map name="domainmap">
+
+                <area
+                    shape="rect"
+                    coords="0,0,200,125"
+                    href="internships.html"
+                    alt="Explore internship programs">
+
+                <area
+                    shape="rect"
+                    coords="200,125,400,250"
+                    href="registration.html"
+                    alt="Register for internship">
+
+            </map>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Gallery Information</h2>
+
+            <p>
+                Our gallery displays internship training,
+                workshops and student activities.
+            </p>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-box">
+            <h3>DevTech IT Solution</h3>
+            <p>Your Vision, Our Tech.</p>
+        </div>
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="services.html">Services</a>
+            <a href="internships.html">Internships</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h3>Reach Us</h3>
+            <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a>
+            <a href="https://www.devtechitsolution.in" target="_blank" rel="noopener">www.devtechitsolution.in</a>
+        </div>
+        <p class="copy">&copy; 2026 DevTech IT Solution.</p>
+    </footer>
+
+</body>
+</html>
